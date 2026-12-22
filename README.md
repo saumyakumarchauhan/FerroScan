@@ -1,4 +1,8 @@
-# Industrial Surface Defect Detection [BSDA2001P]
+# FerroScan 🔩
+
+**Pixel-level steel surface defect segmentation with a CLAHE-boosted U-Net++ × FPN ensemble.**
+
+> Originally built as the course project for *Industrial Surface Defect Detection* (BSDA2001P).
 
 End-to-end multi-label semantic segmentation pipeline for detecting and localizing four steel surface defect classes (`defect_a`, `defect_b`, `defect_c`, `defect_d`) on `128 × 800` rolled strip images.
 
